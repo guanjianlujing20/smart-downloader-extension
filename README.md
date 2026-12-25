@@ -4,7 +4,8 @@ Find verified official download links for **Windows** and **macOS** desktop soft
 
 - **Website:** https://smart-downloader.com/
 - **Chrome Web Store:** https://chromewebstore.google.com/detail/lbcfdkicmgkgibiejblojmgfphhaejah
-- **50+ Official Download Verification Guides:** https://smart-downloader.com/apps/
+- **Official Download Verification Guides:** https://smart-downloader.com/apps/
+- **70-App Official Domains Cheat Sheet:** https://smart-downloader.com/guides/official-download-domains-cheat-sheet/
 - **Privacy Policy:** https://smart-downloader.com/privacy/
 
 ## Why Smart Downloader Exists
@@ -30,7 +31,7 @@ Smart Downloader checks live official publisher pages and returns the **Top 2 ve
 | OBS Studio | `obsproject.com` | [OBS Studio Guide](https://smart-downloader.com/apps/obs-studio/) |
 | 7-Zip | `7-zip.org` | [7-Zip Guide](https://smart-downloader.com/apps/7-zip/) |
 | VLC media player | `videolan.org` | [VLC Guide](https://smart-downloader.com/apps/vlc/) |
-| Visual Studio Code | `code.visualstudio.com` | [VS Code Guide](https://smart-downloader.com/apps/visual-studio-code/) |
+| MSI Afterburner | `msi.com` | [MSI Afterburner Guide](https://smart-downloader.com/apps/msi-afterburner/) |
 | Rufus | `rufus.ie` | [Rufus Guide](https://smart-downloader.com/apps/rufus/) |
 | PuTTY | `chiark.greenend.org.uk` | [PuTTY Guide](https://smart-downloader.com/apps/putty/) |
 | KeePassXC | `keepassxc.org` | [KeePassXC Guide](https://smart-downloader.com/apps/keepassxc/) |
@@ -38,7 +39,7 @@ Smart Downloader checks live official publisher pages and returns the **Top 2 ve
 | qBittorrent | `qbittorrent.org` | [qBittorrent Guide](https://smart-downloader.com/apps/qbittorrent/) |
 | FileZilla Client | `filezilla-project.org` | [FileZilla Guide](https://smart-downloader.com/apps/filezilla/) |
 
-Browse all 50 verified guides at [smart-downloader.com/apps/](https://smart-downloader.com/apps/).
+Browse all 20 deep verification guides at [smart-downloader.com/apps/](https://smart-downloader.com/apps/) or the [70-app Official Domains Cheat Sheet](https://smart-downloader.com/guides/official-download-domains-cheat-sheet/).
 
 ## Install
 
