@@ -1,0 +1,44 @@
+{
+  "extName": {
+    "message": "Smart Downloader — 官方软件下载直链核验"
+  },
+  "extShortName": {
+    "message": "Smart Downloader"
+  },
+  "extDescription": {
+    "message": "一键核验 Windows 与 macOS 软件真实官网下载链接，避开搜索引擎假下载广告、捆绑安装器与第三方仿冒镜像站。"
+  },
+  "popupPlaceholder": {
+    "message": "搜索桌面软件（如 OBS Studio、7-Zip）…"
+  },
+  "searchBtn": {
+    "message": "搜索"
+  },
+  "searchingBtn": {
+    "message": "核验中…"
+  },
+  "osAny": {
+    "message": "不限"
+  },
+  "tryLabel": {
+    "message": "试试："
+  },
+  "zeroHosted": {
+    "message": "不托管任何安装包"
+  },
+  "visitOfficial": {
+    "message": "前往官网 ↗"
+  },
+  "verifyOfficialLink": {
+    "message": "核验官网直链"
+  },
+  "avoidFakeAds": {
+    "message": "避开假下载广告 — 一键核验软件真实官网"
+  },
+  "scanningOfficial": {
+    "message": "正在实时扫描官网下载页提取直链…"
+  },
+  "moreVerifiedLinks": {
+    "message": "更多已验证链接"
+  }
+}

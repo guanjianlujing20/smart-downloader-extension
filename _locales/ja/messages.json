@@ -1,0 +1,44 @@
+{
+  "extName": {
+    "message": "Smart Downloader — 公式ダウンロードリンク検索"
+  },
+  "extShortName": {
+    "message": "Smart Downloader"
+  },
+  "extDescription": {
+    "message": "Windows・macOS向けソフトの公式ダウンロード先をリアルタイム検証。偽ダウンロード広告やアドウェア入りミラーサイトを回避します。"
+  },
+  "popupPlaceholder": {
+    "message": "ソフト名を検索（例: OBS Studio, 7-Zip）…"
+  },
+  "searchBtn": {
+    "message": "検索"
+  },
+  "searchingBtn": {
+    "message": "検証中…"
+  },
+  "osAny": {
+    "message": "指定なし"
+  },
+  "tryLabel": {
+    "message": "例:"
+  },
+  "zeroHosted": {
+    "message": "ファイル非ホスティング"
+  },
+  "visitOfficial": {
+    "message": "公式サイトへ ↗"
+  },
+  "verifyOfficialLink": {
+    "message": "公式リンクを検証"
+  },
+  "avoidFakeAds": {
+    "message": "偽広告を回避 — 公式サイトをワンクリック確認"
+  },
+  "scanningOfficial": {
+    "message": "公式ダウンロードページを検証中…"
+  },
+  "moreVerifiedLinks": {
+    "message": "その他の公式リンク"
+  }
+}

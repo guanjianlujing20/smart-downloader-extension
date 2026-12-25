@@ -1,0 +1,44 @@
+{
+  "extName": {
+    "message": "Smart Downloader — Enlaces Oficiales de Descarga"
+  },
+  "extShortName": {
+    "message": "Smart Downloader"
+  },
+  "extDescription": {
+    "message": "Encuentra enlaces oficiales verificados para software de Windows y macOS sin anuncios falsos ni instaladores con adware."
+  },
+  "popupPlaceholder": {
+    "message": "Buscar software (ej. OBS Studio, 7-Zip)…"
+  },
+  "searchBtn": {
+    "message": "Buscar"
+  },
+  "searchingBtn": {
+    "message": "Verificando…"
+  },
+  "osAny": {
+    "message": "Todos"
+  },
+  "tryLabel": {
+    "message": "Prueba:"
+  },
+  "zeroHosted": {
+    "message": "Sin archivos alojados"
+  },
+  "visitOfficial": {
+    "message": "Sitio Oficial ↗"
+  },
+  "verifyOfficialLink": {
+    "message": "Verificar Enlace Oficial"
+  },
+  "avoidFakeAds": {
+    "message": "Evita anuncios falsos — verifica la fuente oficial"
+  },
+  "scanningOfficial": {
+    "message": "Escaneando páginas oficiales verificadas…"
+  },
+  "moreVerifiedLinks": {
+    "message": "Más enlaces verificados"
+  }
+}

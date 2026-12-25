@@ -5,6 +5,15 @@
   const intent = globalThis.SmartDownloaderIntent
   if (!intent) return
 
+  function t(key, fallback) {
+    try {
+      const msg = typeof chrome !== 'undefined' && chrome.i18n && chrome.i18n.getMessage(key)
+      return msg || fallback
+    } catch {
+      return fallback
+    }
+  }
+
   function getSearchQueryFromPage() {
     const params = new URLSearchParams(window.location.search)
     return intent.cleanQuery(params.get('q') || '')
@@ -35,6 +44,12 @@
       if (aside) return { container: aside, prepend: true, compact: false }
       const results = document.getElementById('b_results')
       if (results) return { container: results, prepend: true, compact: true }
+    }
+    if (host.includes('duckduckgo.')) {
+      const sidebar = document.querySelector('section[data-testid="sidebar"]') || document.querySelector('.results--sidebar')
+      if (sidebar) return { container: sidebar, prepend: true, compact: false }
+      const main = document.querySelector('section[data-testid="mainline"]') || document.getElementById('links_wrapper')
+      if (main) return { container: main, prepend: true, compact: true }
     }
     return null
   }
@@ -260,13 +275,13 @@
     const text = document.createElement('p')
     text.className = 'sd-prompt-text'
     const osSuffix = targetPlatform === 'macos' ? ' (macOS)' : targetPlatform === 'windows' ? ' (Windows)' : ''
-    text.textContent = `Avoid fake download ads — verify the official source${osSuffix}.`
+    text.textContent = `${t('avoidFakeAds', 'Avoid fake download ads — verify the official source')}${osSuffix}.`
     prompt.appendChild(text)
 
     const verifyBtn = document.createElement('button')
     verifyBtn.type = 'button'
     verifyBtn.className = 'sd-verify-btn'
-    verifyBtn.textContent = 'Verify Official Link'
+    verifyBtn.textContent = t('verifyOfficialLink', 'Verify Official Link')
     verifyBtn.addEventListener('click', () => triggerVerify(verifyBtn))
     prompt.appendChild(verifyBtn)
 
@@ -329,7 +344,7 @@
       link.href = safeUrl
       link.target = '_blank'
       link.rel = 'noopener noreferrer'
-      link.textContent = 'Visit Official ↗'
+      link.textContent = t('visitOfficial', 'Visit Official ↗')
       foot.appendChild(link)
 
       row.appendChild(foot)
@@ -360,7 +375,7 @@
     while (bodyArea.firstChild) bodyArea.removeChild(bodyArea.firstChild)
     const status = document.createElement('div')
     status.className = 'sd-status'
-    status.textContent = 'Scanning official pages for verified download links…'
+    status.textContent = t('scanningOfficial', 'Scanning official pages for verified download links…')
     bodyArea.appendChild(status)
 
     chrome.runtime.sendMessage(

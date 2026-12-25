@@ -1,7 +1,12 @@
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
+import { dirname, join } from 'node:path'
 import test from 'node:test'
+import { fileURLToPath } from 'node:url'
 
+const __dirname = dirname(fileURLToPath(import.meta.url))
+const extRoot = dirname(__dirname)
 const require = createRequire(import.meta.url)
 const intent = require('../intent.js')
 
@@ -36,4 +41,17 @@ test('validates only http/https URLs as safe links', () => {
   assert.equal(intent.isSafeHttpUrl('javascript:alert(1)'), null)
   assert.equal(intent.isSafeHttpUrl('data:text/html,hi'), null)
   assert.equal(intent.isSafeHttpUrl('file:///etc/passwd'), null)
+})
+
+test('i18n locales are valid JSON and satisfy Chrome/Edge Web Store length limits', () => {
+  const locales = ['en', 'zh_CN', 'ja', 'de', 'es']
+  const requiredKeys = ['extName', 'extShortName', 'extDescription', 'visitOfficial', 'verifyOfficialLink']
+  for (const loc of locales) {
+    const data = JSON.parse(readFileSync(join(extRoot, '_locales', loc, 'messages.json'), 'utf8'))
+    for (const key of requiredKeys) {
+      assert.ok(typeof data[key]?.message === 'string' && data[key].message.length > 0, `${loc}.${key} missing`)
+    }
+    assert.ok(data.extName.message.length <= 75, `${loc}.extName exceeds 75 chars`)
+    assert.ok(data.extDescription.message.length <= 132, `${loc}.extDescription exceeds 132 chars`)
+  }
 })

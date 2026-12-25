@@ -1,6 +1,15 @@
 ;(function () {
   const { urlTypeLabel, isSafeHttpUrl } = globalThis.SmartDownloaderIntent
 
+  function t(key, fallback) {
+    try {
+      const msg = typeof chrome !== 'undefined' && chrome.i18n && chrome.i18n.getMessage(key)
+      return msg || fallback
+    } catch {
+      return fallback
+    }
+  }
+
   const form = document.getElementById('search-form')
   const input = document.getElementById('query-input')
   const submitBtn = document.getElementById('submit-btn')
@@ -47,7 +56,7 @@
   function setLoading(isLoading) {
     loading = isLoading
     submitBtn.disabled = isLoading
-    submitBtn.textContent = isLoading ? 'Searching…' : 'Search'
+    submitBtn.textContent = isLoading ? t('searchingBtn', 'Searching…') : t('searchBtn', 'Search')
     statusBox.classList.toggle('hidden', !isLoading)
     clearStageTimers()
     if (isLoading) {
@@ -124,7 +133,7 @@
     cta.href = safeUrl
     cta.target = '_blank'
     cta.rel = 'noopener noreferrer'
-    cta.textContent = 'Visit Official ↗'
+    cta.textContent = t('visitOfficial', 'Visit Official ↗')
     bottom.appendChild(cta)
 
     card.appendChild(bottom)
@@ -177,7 +186,7 @@
     }
 
     if (data.alternatives && data.alternatives.length > 0) {
-      altSummary.textContent = `More verified links (${data.alternatives.length})`
+      altSummary.textContent = `${t('moreVerifiedLinks', 'More verified links')} (${data.alternatives.length})`
       for (const item of data.alternatives) {
         const row = createAltRow(item)
         if (row) altList.appendChild(row)
@@ -215,12 +224,30 @@
     )
   }
 
+  input.placeholder = t('popupPlaceholder', input.placeholder)
+  submitBtn.textContent = t('searchBtn', 'Search')
+  const anyBtn = osButtons.find((b) => b.dataset.platform === '')
+  if (anyBtn) anyBtn.textContent = t('osAny', 'Any')
+  const tryLabel = document.querySelector('.examples-label')
+  if (tryLabel) tryLabel.textContent = t('tryLabel', 'Try:')
+  const zeroHostedEl = document.querySelector('.popup-footer > span')
+  if (zeroHostedEl) zeroHostedEl.textContent = t('zeroHosted', 'Zero hosted files')
+
   syncOsButtons()
 
   for (const btn of osButtons) {
     btn.addEventListener('click', () => {
       selectedPlatform = btn.dataset.platform || ''
-      syncOsButtons()
+      input.placeholder = t('popupPlaceholder', input.placeholder)
+  submitBtn.textContent = t('searchBtn', 'Search')
+  const anyBtn = osButtons.find((b) => b.dataset.platform === '')
+  if (anyBtn) anyBtn.textContent = t('osAny', 'Any')
+  const tryLabel = document.querySelector('.examples-label')
+  if (tryLabel) tryLabel.textContent = t('tryLabel', 'Try:')
+  const zeroHostedEl = document.querySelector('.popup-footer > span')
+  if (zeroHostedEl) zeroHostedEl.textContent = t('zeroHosted', 'Zero hosted files')
+
+  syncOsButtons()
     })
   }
 
