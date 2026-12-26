@@ -18,17 +18,21 @@ Smart Downloader checks live official publisher pages and returns the **Top 2 ve
 ## Key Features
 
 - **Toolbar Popup Finder:** Type any Windows or macOS desktop app name and get the Top 2 verified official links in seconds.
-- **Google & Bing Search Guard:** Detects desktop software download searches locally in your browser and offers a non-intrusive 1-click **Verify Official Link** bar.
+- **Google, Bing & DuckDuckGo Search Guard:** Detects desktop software download searches locally in your browser and offers a non-intrusive 1-click **Verify Official Link** bar.
+- **5 Native Languages (`v0.1.1`):** English (`en`), Simplified Chinese (`zh_CN`), Japanese (`ja`), German (`de`), and Spanish (`es`).
 - **Zero Hosted Files:** Smart Downloader never hosts, mirrors, repacks, or modifies installers.
 - **Privacy-First by Design:**
   - No accounts, logins, or tracking cookies.
   - No search history stored in your browser.
-  - Search queries on Google/Bing are checked **100% locally** and are never sent to `smart-downloader.com` unless you explicitly click **Verify Official Link**.
+  - Search queries on Google, Bing, and DuckDuckGo are checked **100% locally** and are never sent to `smart-downloader.com` unless you explicitly click **Verify Official Link**.
 
 ## Install
 
-### Option 1: Chrome Web Store (Recommended)
-Install directly from the official [Chrome Web Store listing](https://chromewebstore.google.com/detail/lbcfdkicmgkgibiejblojmgfphhaejah). Works in Google Chrome, Brave, Arc, Edge, and other Chromium desktop browsers.
+### Option 1: Chrome Web Store (Recommended for Chrome, Edge, Brave & Arc)
+Install directly from the official [Chrome Web Store listing](https://chromewebstore.google.com/detail/lbcfdkicmgkgibiejblojmgfphhaejah). Works natively in Google Chrome, Microsoft Edge, Brave, Arc, and other Chromium desktop browsers.
+
+### Option 2: Prebuilt Releases (Chromium & Firefox)
+Download `smart-downloader-extension-v0.1.1.zip` (Chrome/Edge/Brave) or `smart-downloader-extension-v0.1.1-firefox.zip` (Firefox MV3) from [GitHub Releases](https://github.com/guanjianlujing20/smart-downloader-extension/releases).
 
 ### Option 2: Load Unpacked from Source
 1. Clone this repository:
